@@ -1,0 +1,14 @@
+@startuml
+
+class ReactComponent
+class App 
+class HomePage
+class AboutPage
+class CoursesPage
+
+ReactComponent <|-- App
+ReactComponent <|-- HomePage
+ReactComponent <|-- AboutPage
+ReactComponent <|-- CoursesPage
+
+@enduml

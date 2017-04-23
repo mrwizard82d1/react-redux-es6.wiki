@@ -1,0 +1,28 @@
+@startuml
+
+title Application Architecture
+
+[index.html] - [index.js] : scripts
+[index.js] .. [routes.js] : uses routes
+
+note top of routes.js
+Renders routes
+end note
+
+[routes.js] .. [HomePage.js]
+[routes.js] .. [AboutPage.js]
+[routes.js] .. [CoursesPage.js]
+
+note top of HomePage.js
+Render home page
+end note
+
+note top of CoursesPage.js
+Render (empty) courses page
+end note
+
+note top of AboutPage.js
+Render about page
+end note
+
+@enduml
